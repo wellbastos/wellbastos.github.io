@@ -20,19 +20,19 @@ Não encontrei tutoriais em Português sobre o tema e que poderiam ser reproduzi
 Preparar o Sonoff Zbridge Pro  para troca do firmware oficial para Tasmota.
 Virar o dispositivo e remover as borrachas marcadas em vermelho com ajuda de uma chave de fenda.
 
-![[assets/file-20261216110003344.png]]
+![[/assets/file-20261216110003344.png]]
 
 Remover os 4 parafusos philips marcados pelas setas em vermelho
 
-![[assets/file-20261216110349274.png]]
+![[/assets/file-20261216110349274.png]]
 
 Abrir  o case e remover a placa identificar o local de atualização de firmware via conversor USB TTL.
 
-![[assets/file-20261216110541542.png]]
+![[/assets/file-20261216110541542.png]]
 
 Solde na placa o soquete de 5 vias no local  dos pinos para atualização de firmware.
 
-![[assets/file-20261216111011757.png]]
+![[/assets/file-20261216111011757.png]]
 
 Conectar os cabos no adaptador usei uma pequena proto board para auxiliar a conexão dos cabos.
 
@@ -53,11 +53,11 @@ Conecte os cabos nesta sequencia:
 | 5V      | ----               |
 | ----    | GP0 ligada no GND  |
 
-![[assets/file-20261216111138999.png]]
+![[/assets/file-20261216111138999.png]]
 
 GP0 e GND ligados em conjunto e 5V desligado no conversor USB Total
 
-![[assets/file-20261216112653545.png]]
+![[/assets/file-20261216112653545.png]]
 
 ### Troca do firmware:
 
@@ -209,16 +209,16 @@ Hard resetting via RTS pin...
 ```
 
 após gravar o firmware vai aparecer uma rede sem fio com  nome `tasmota-xxxxxxxx` conecte nesta rede.
-![[assets/file-20261216162955306.png]]
+![[/assets/file-20261216162955306.png]]
 
 após conectar  será aberta esta pagina escolha sua rede sem fio e informe a senha e clique em salvar.
 após reiniciar vai informar o IP que foi atribuído na rede.
 
-![[assets/file-20261216163127656.png]]
+![[/assets/file-20261216163127656.png]]
 
 acesse a pagina do Tasmota deve parecer como a imagem abaixo:
 
-![[assets/file-20261213233727673.png]]
+![[/assets/file-20261213233727673.png]]
 
 ### Configurar para Zigbee coordinator  
 
@@ -231,11 +231,11 @@ cc.load("SonoffZBPro_coord_20220219.hex")
 cc.check()
 ```
 
-![[assets/file-20261213234655095.png]]
+![[/assets/file-20261213234655095.png]]
 
 e clique em `Run code (or press 'Enter' twice)` se tudo estiver correto deverá aparecer o resultado abaixo:
 
-![[assets/file-20261213234913116.png]]
+![[/assets/file-20261213234913116.png]]
 
 Grave o com o comando abaixo:
 
@@ -247,11 +247,11 @@ clique em `Run code (or press 'Enter' twice)`.
 Este processo leva uns 5 minutos aproximadamente para concluir, deve escrever que o processo foi executado com sucesso.
 A tela ficou congelada sem escrever o resultado mas na console marcou que o flash obteve exito.
 
-![[assets/file-20261216164540827.png]]
+![[/assets/file-20261216164540827.png]]
 
 Após o restart  já vai estar funcionando como um gateway zigbee aceitando qualquer tipo de dispositivo Zigbee independente da plataforma Tuya ou Sonoff. 
 
-![[assets/file-20261216164954912.png]]
+![[/assets/file-20261216164954912.png]]
 
 Clique no botão `Zigbee Permit Join`  e coloque o dispositivo Zigbee em modo de pareamento e aguarde o interview e adição do dispositivo na rede.
 
