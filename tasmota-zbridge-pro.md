@@ -231,7 +231,7 @@ cc.load("SonoffZBPro_coord_20220219.hex")
 cc.check()
 ```
 
-![[/assets/file-20261213234655095.png]]
+(/assets/file-20261213234655095.png)
 
 e clique em `Run code (or press 'Enter' twice)` se tudo estiver correto deverá aparecer o resultado abaixo:
 
