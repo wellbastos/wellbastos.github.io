@@ -1,5 +1,6 @@
-
-
+---
+title: Sonoff Zbridge Pro com Firmware Tasmota
+---
 
 Na minha casa automatizada utilizo o Home Assistant e prezo por não expor meus dispositivos publicamente opto por equipamentos Zigbee, Matter, e dispositivos feitos com esp com firmware Esphome ou tasmota.
 
