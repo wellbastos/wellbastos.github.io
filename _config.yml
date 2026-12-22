@@ -5,7 +5,7 @@ relative_links:
   collections: true
 include:
   # - CONTRIBUTING.md
-  - README.md
+  # - README.md
   - tasmota-zbridge-pro.md
   - about.md
   # - LICENSE.md
