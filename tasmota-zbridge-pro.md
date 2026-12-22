@@ -1,5 +1,5 @@
 
-# Sonoff Zbridge Pro com Firmware Tasmota
+
 
 Na minha casa automatizada utilizo o Home Assistant e prezo por não expor meus dispositivos publicamente opto por equipamentos Zigbee, Matter, e dispositivos feitos com esp com firmware Esphome ou tasmota.
 
@@ -8,6 +8,7 @@ Na minha residencia não consigo usar apenas um gateway Zigbee pela disposição
 Uso há 5 anos o Sonoff Zbridge com firmware modificado para Tasmota em modo coordinator com Zigbee2 Mqtt e me atende muito bem e resolvi expandir a malha com  mais 2 Sonoff Zbridge Pro com firmware Tasmota dividos por zonas.
 
 Não encontrei tutoriais em Português sobre o tema e que poderiam ser reproduzidos por qualquer um.
+
 ## Requisitos:
 -  Sonoff Zbridge Pro.
 - Adaptador conversor usb serial CH340.
@@ -15,6 +16,7 @@ Não encontrei tutoriais em Português sobre o tema e que poderiam ser reproduzi
 - soquete de 5 pinos.
 - esptool.
 - firmware tasmota32-zbbrdgpro.factory.bin
+
 ## Como fazer
 
 Preparar o Sonoff Zbridge Pro  para troca do firmware oficial para Tasmota.
