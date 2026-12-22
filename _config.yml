@@ -4,15 +4,8 @@ relative_links:
   enabled: true
   collections: true
 include:
-  # - CONTRIBUTING.md
-  # - README.md
+  - index.md
   - tasmota-zbridge-pro.md
   - about.md
-  # - LICENSE.md
-  # - COPYING.md
-  # - CODE_OF_CONDUCT.md
-  # - CONTRIBUTING.md
-  # - ISSUE_TEMPLATE.md
-  # - PULL_REQUEST_TEMPLATE.md
 
 theme: jekyll-theme-tactile
