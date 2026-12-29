@@ -2,7 +2,7 @@ plugins:
   - jekyll-relative-links
 lang: pt-BR
 title: Miudinho
-description: Tutoriais e anotações sobre automação residencial e tecnologia.
+description: Tutoriais e anotações sobre tecnologia e automação residencial.
 relative_links:
   enabled: true
   collections: true
