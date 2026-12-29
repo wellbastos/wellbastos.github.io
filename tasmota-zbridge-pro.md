@@ -14,8 +14,8 @@ Não encontrei tutoriais em Português sobre o tema e que poderiam ser reproduzi
 
 ## Neste guia
 
-- [Requisitos](#requisitos)
-- [Como fazer](#como-fazer)
+  - [Requisitos](#requisitos)
+  - [Como fazer](#como-fazer)
   - [Troca do firmware](#troca-do-firmware)
   - [Backup do firmware Sonoff](#backup-do-firmware-sonoff)
   - [Apagar a memória flash](#apagar-a-memoria-flash)
