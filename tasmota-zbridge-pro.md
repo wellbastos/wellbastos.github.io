@@ -1,5 +1,7 @@
 ---
 title: Sonoff Zbridge Pro com Firmware Tasmota
+description: Guia de instalação do Tasmota e configuração do Sonoff Zbridge Pro como coordenador Zigbee.
+layout: default
 ---
 
 Na minha casa automatizada utilizo o Home Assistant e prezo por não expor meus dispositivos publicamente opto por equipamentos Zigbee, Matter, e dispositivos feitos com esp com firmware Esphome ou tasmota.
@@ -10,7 +12,17 @@ Uso há 5 anos o Sonoff Zbridge com firmware modificado para Tasmota em modo coo
 
 Não encontrei tutoriais em Português sobre o tema e que poderiam ser reproduzidos por qualquer um.
 
-## Requisitos:
+## Neste guia
+
+- [Requisitos](#requisitos)
+- [Como fazer](#como-fazer)
+  - [Troca do firmware](#troca-do-firmware)
+  - [Backup do firmware Sonoff](#backup-do-firmware-sonoff)
+  - [Apagar a memória flash](#apagar-a-memoria-flash)
+  - [Gravar o firmware Tasmota](#gravar-o-firmware-tasmota)
+  - [Configurar como coordenador Zigbee](#configurar-como-coordenador-zigbee)
+
+## Requisitos {#requisitos}
 -  Sonoff Zbridge Pro.
 - Adaptador conversor usb serial CH340.
 - cabos de conexão.
@@ -18,7 +30,7 @@ Não encontrei tutoriais em Português sobre o tema e que poderiam ser reproduzi
 - esptool.
 - firmware tasmota32-zbbrdgpro.factory.bin
 
-## Como fazer
+## Como fazer {#como-fazer}
 
 Preparar o Sonoff Zbridge Pro  para troca do firmware oficial para Tasmota.
 Virar o dispositivo e remover as borrachas marcadas em vermelho com ajuda de uma chave de fenda.
@@ -62,7 +74,7 @@ GP0 e GND ligados em conjunto e 5V desligado no conversor USB Total
 
 ![Pinos GP0 e GND conectados e alimentação de 5 V desconectada](assets/file-20261216112653545.png)
 
-### Troca do firmware:
+### Troca do firmware {#troca-do-firmware}
 
 Encontrar o dispositivo no terminal após pluga-lo na porta usb o meu foi identificado como `cu.usbserial-1430` pode identificar o seu com o comando no terminal no Linux e Mac:
 
@@ -123,7 +135,7 @@ Detected flash size: 4MB
 Hard resetting via RTS pin...
 ```
 
-### Backup do firmware sonoff
+### Backup do firmware Sonoff {#backup-do-firmware-sonoff}
 
 ```sh
 python3 -m esptool --chip esp32 --port /dev/cu.usbserial-1430 --baud 115200 read_flash 0x0 0x400000 backup-sonoff.bin 
@@ -154,7 +166,7 @@ Resposta:
 backup-sonoff.bin
 ```
 
-### Apagar a memória flash
+### Apagar a memória flash {#apagar-a-memoria-flash}
 
 ```sh
 python3 -m esptool --chip esp32 --port /dev/cu.usbserial-1430 erase_flash 
@@ -183,7 +195,7 @@ ls
 tasmota32-zbbrdgpro.factory.bin
 ```
 
-### Gravando o firmware Tasmota
+### Gravar o firmware Tasmota {#gravar-o-firmware-tasmota}
 
 ```sh
 python3 -m esptool --chip esp32 --port /dev/cu.usbserial-1430 --baud 115200 write_flash 0x0 tasmota32-zbbrdgpro.factory.bin 
@@ -223,7 +235,7 @@ acesse a pagina do Tasmota deve parecer como a imagem abaixo:
 
 ![Página inicial do Tasmota](assets/file-20261213233727673.png)
 
-### Configurar para Zigbee coordinator  
+### Configurar como coordenador Zigbee {#configurar-como-coordenador-zigbee}
 
 No menu navegue ate `tools > Manage File System` e valide se existe o arquivo `SonoffZBPro_coord_20220219.hex` .
 Retorne ao menu navegue ate `tools > Berry Scripting Console` e cole o código abaixo:

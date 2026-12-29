@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'pt-BR' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/print.css' | relative_url }}" media="print">
+    {% seo %}
+    {% include head-custom.html %}
+  </head>
+  <body>
+    <div id="container">
+      <div class="inner">
+        <header>
+          <h1>{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
+          {% assign page_description = page.description | default: site.description %}
+          {% if page_description %}<p class="site-description">{{ page_description }}</p>{% endif %}
+        </header>
+        {% include site-nav.html %}
+        <hr>
+        <main id="main_content">
+          {{ content }}
+        </main>
+        <footer class="site-footer">
+          <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
