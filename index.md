@@ -10,7 +10,7 @@ title: Início
 description: Tutoriais práticos de automação residencial e tecnologia.
 ---
 
-Este é o espaço onde registro experiências e procedimentos de automação residencial, Home Assistant e dispositivos Zigbee.
+Este é o espaço onde registro as minhas experiências com automação residencial, Home Assistant e dispositivos Zigbee.
 
 ## Tutoriais
 
